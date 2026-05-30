@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#fecaca"/>
+<stop offset="100%" stop-color="#ffffff"/>
+</linearGradient>
+</defs>
+<rect width="360" height="260" rx="28" fill="url(#g)" stroke="#ef4444" stroke-width="8"/>
+<circle cx="180" cy="100" r="70" fill="#ffffff" opacity="0.95"/>
+<text x="180" y="125" text-anchor="middle" font-size="76">🍉</text>
+<rect x="45" y="190" width="270" height="44" rx="16" fill="#ffffff" opacity="0.94"/>
+<text x="180" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">watermelon</text>
+</svg>
